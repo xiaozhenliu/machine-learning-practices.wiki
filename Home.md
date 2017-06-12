@@ -3,7 +3,7 @@
 # Logistics
 
 - Resources
-- Schedule
+- [进度表](https://github.com/xiaozhenliu/machine-learning-practices/wiki/Schedule)
 
 # 大家的笔记和练习
 
