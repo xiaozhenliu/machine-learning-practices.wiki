@@ -15,7 +15,7 @@
 |2017-6-10 Sat|3.1-3.2|pp.53-57|Ex3.1|
 |2017-6-11 Sun|3.3-3.4|pp.58-63|Ex3.2-3.6|
 |**Week 3**|
-|2017-6-12 Mon|3.5-3.7|pp.63-68|Ex3.7-3.10, [Kaggle Iris Data Set](https://www.kaggle.com/poolmoon/wb-iris-classification?scriptVersionId=122751|
+|2017-6-12 Mon|3.5-3.7|pp.63-68|Ex3.7-3.10, [Kaggle Iris Data Set](https://www.kaggle.com/poolmoon/wb-iris-classification)|
 |2017-6-13 Tue|-|-|[Kaggle Credit Card Fraud Detection](https://www.kaggle.com/poolmoon/wb-credit-card-fraud-detection)|
 |2017-6-14 Wed|4.1-4.2|pp.73-79|Ex4.1|
 |2017-6-15 Thu|4.3|pp.79-83|Ex4.2|
