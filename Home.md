@@ -22,5 +22,6 @@
 - 南海小鳄：https://github.com/Lyu0709/machine-learning
 - Anifོacc：https://github.com/JeremiahZhang/gopython/tree/master/AI/machine-learning-book-of-zhou
 - Scott：https://github.com/scottming/MachineLearningPractices
+- SherlockLiao：https://github.com/SherlockLiao/note-of-machine-learning-by-zhou-zhi-hua
 
 （在小密圈中选择#自我介绍#标签可以看到大家的自我介绍）
