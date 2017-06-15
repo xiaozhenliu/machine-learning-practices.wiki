@@ -1,4 +1,4 @@
-(editing...)
+Last updated: 2017/6/15 11:25 AM UTC/GMT+8hours
 
 # 最近通知
 
