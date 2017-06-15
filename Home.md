@@ -7,7 +7,7 @@
 # 使用指南
 - 进度安排，见[学习进度表(每周更新)](https://github.com/xiaozhenliu/machine-learning-practices/wiki/Schedule)
 - 每天：自己阅读西瓜书上至少5页的内容及做相应习题，圈主会在晚6点前发布1-2分钟语音导读
-- 每周：做相关实战练习，圈主会发布Kaggle上的 Notebook 模板（见进度表中链接）。另外周六晚有1-2小时视频会议
+- 每周：做相关实战练习，圈主会发布Kaggle上的 Notebook 模板（见进度表中链接，或[所有实战数据集列表](https://github.com/xiaozhenliu/machine-learning-practices/wiki/Datasets)）。另外周六晚有1-2小时视频会议
 
 # 常用资源
 
