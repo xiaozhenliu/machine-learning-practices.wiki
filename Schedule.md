@@ -18,6 +18,6 @@
 |2017-6-12 Mon|3.5-3.7|pp.63-68|Ex3.7-3.10, [Kaggle Iris Data Set](https://www.kaggle.com/poolmoon/wb-iris-classification)|
 |2017-6-13 Tue|-|-|[Kaggle Credit Card Fraud Detection](https://www.kaggle.com/poolmoon/wb-credit-card-fraud-detection)|
 |2017-6-14 Wed|4.1-4.2|pp.73-79|Ex4.1|
-|2017-6-15 Thu|4.3|pp.79-83|Ex4.2|
+|2017-6-15 Thu|4.3|pp.79-83|Ex4.2, [Kaggle Titanic Competition](https://www.kaggle.com/poolmoon/wb-titanic-competition-2017)|
 |2017-6-16 Fri|4.4|pp.83-88|Ex4.3-4.6|
 |2017-6-17 Sat|4.5-4.6|pp.88-92|Ex4.7-4.10|
