@@ -21,3 +21,16 @@
 |2017-6-15 Thu|4.3|pp.79-83|Ex4.2, [Kaggle Titanic Competition](https://www.kaggle.com/poolmoon/wb-titanic-competition-2017)|
 |2017-6-16 Fri|4.4|pp.83-88|Ex4.3-4.6|
 |2017-6-17 Sat|4.5-4.6|pp.88-92|Ex4.7-4.10|
+|**Week 4**|
+|2017-6-19 Mon|5.1-5.2|pp.97-101|Ex5.1-5.2|
+|2017-6-20 Tue|5.3|pp.101-106||
+|2017-6-21 Wed|5.4|pp.106-107|Ex5.3-5.4|
+|2017-6-22 Thu|-|-|Ex5.5-5.6|
+|2017-6-23 Fri|-|-|[Kaggle HR Anlysis by Neural Networks](https://www.kaggle.com/poolmoon/wb-hr-analysis-by-neural-network1/)|
+|**Week 5**|
+|2017-6-26 Mon|5.5|pp.108-112|Ex5.7-5.9|
+|2017-6-28 Wed|5.6|pp.113-115|-|
+|2017-6-29 Thu|5.7|pp.115|-|
+|2017-6-30 Fri|-|-|Ex5.10|
+|2017-7-1 Sat|-|-|Review-1|
+|2017-7-2 Sun|-|-|Review-2|
