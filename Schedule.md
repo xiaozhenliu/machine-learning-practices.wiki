@@ -42,7 +42,7 @@
 |2017-7-16 Sun|6.5-6.6|pp.133-139|Ex6.7-6.10|
 |**Week 8**| 
 |2017-7-17 Mon|6.7|pp.139|[Keras Mini Project: Student Admissions](https://github.com/udacity/aind2-dl.git)|
-|2017-7-18 Tue|-|-|TBA|
+|2017-7-18 Tue|-|-|[Kaggle Gender Recognition by Voice](https://www.kaggle.com/primaryobjects/voicegender)|
 |2017-7-19 Wed|7.1-7.2|pp.147-150|Ex7.1|
 |2017-7-20 Thu|7.3|pp.150-154|Ex7.2-7.4|
 |2017-7-21 Fri|7.4|pp.154-156|Ex7.5-7.7|
